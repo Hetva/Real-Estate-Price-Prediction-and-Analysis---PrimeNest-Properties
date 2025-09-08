@@ -1,5 +1,3 @@
-# Real-Estate-Price-Prediction-and-Analysis---PrimeNest-Properties
-
 # 🏡 Real Estate Price Prediction using Machine Learning
 
 ## 📌 Project Overview
@@ -19,7 +17,6 @@ It covers **data preprocessing, feature engineering, exploratory data analysis (
 
 ### 1. Data Preprocessing
 - Handled missing values and outliers.  
-- Applied **One-Hot Encoding** for categorical variables.  
 - Scaled numerical features using **Pipelines**.  
 - Split the dataset into training and test sets.
 
